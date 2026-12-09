@@ -1,0 +1,125 @@
+[
+  {
+    "bookSourceComment": "UAA小说·言璃版（镜像域名V26）。\n【域名修复】m.uaa.com / www.uaa.com 当前存在访问异常，默认改用官方备用线路 https://www.uaa002.com。\n【解析】沿用V25：/novel/load 搜索与分类、.nd-*详情、#ndcBody目录、.reader-body p正文。\n【登录】不同域名Cookie独立，导入V26后请在 uaa002.com 镜像重新登录一次。\n【其他官方备用】uaa001.com～uaa010.com、uaa2601.com～uaa2610.com。",
+    "bookSourceGroup": "成人小说",
+    "bookSourceName": "UAA小说·言璃版（自动更新）",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.uaa002.com",
+    "bookUrlPattern": "https?://(www\\.)?uaa(?:00[1-9]|010|26(?:0[1-9]|10))\\.com/novel/(intro|chapter)\\?id=.*",
+    "customOrder": 0,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreUrl": "[{\"title\":\"最新上架\",\"url\":\"https://www.uaa002.com/novel/load?page={{page}}&size=20&orderType=1\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},{\"title\":\"最近更新\",\"url\":\"https://www.uaa002.com/novel/load?page={{page}}&size=20&orderType=2\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},{\"title\":\"最多观看\",\"url\":\"https://www.uaa002.com/novel/load?page={{page}}&size=20&orderType=3\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},{\"title\":\"最多收藏\",\"url\":\"https://www.uaa002.com/novel/load?page={{page}}&size=20&orderType=4\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.4}},{\"title\":\"题材\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},{\"title\":\"都市\",\"url\":\"https://www.uaa002.com/novel/load?category=%E9%83%BD%E5%B8%82&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"校园\",\"url\":\"https://www.uaa002.com/novel/load?category=%E6%A0%A1%E5%9B%AD&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"乱伦\",\"url\":\"https://www.uaa002.com/novel/load?category=%E4%B9%B1%E4%BC%A6&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"玄幻\",\"url\":\"https://www.uaa002.com/novel/load?category=%E7%8E%84%E5%B9%BB&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"系统\",\"url\":\"https://www.uaa002.com/novel/load?category=%E7%B3%BB%E7%BB%9F&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"穿越\",\"url\":\"https://www.uaa002.com/novel/load?category=%E7%A9%BF%E8%B6%8A&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"武侠\",\"url\":\"https://www.uaa002.com/novel/load?category=%E6%AD%A6%E4%BE%A0&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"奇幻\",\"url\":\"https://www.uaa002.com/novel/load?category=%E5%A5%87%E5%B9%BB&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"乡村\",\"url\":\"https://www.uaa002.com/novel/load?category=%E4%B9%A1%E6%9D%91&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"历史\",\"url\":\"https://www.uaa002.com/novel/load?category=%E5%8E%86%E5%8F%B2&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"明星\",\"url\":\"https://www.uaa002.com/novel/load?category=%E6%98%8E%E6%98%9F&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"科幻\",\"url\":\"https://www.uaa002.com/novel/load?category=%E7%A7%91%E5%B9%BB&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"同人\",\"url\":\"https://www.uaa002.com/novel/load?category=%E5%90%8C%E4%BA%BA&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"标签\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},{\"title\":\"后宫\",\"url\":\"https://www.uaa002.com/novel/load?includeTags=%E5%90%8E%E5%AE%AB&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"调教\",\"url\":\"https://www.uaa002.com/novel/load?includeTags=%E8%B0%83%E6%95%99&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"人妻\",\"url\":\"https://www.uaa002.com/novel/load?includeTags=%E4%BA%BA%E5%A6%BB&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"剧情\",\"url\":\"https://www.uaa002.com/novel/load?includeTags=%E5%89%A7%E6%83%85&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"熟女\",\"url\":\"https://www.uaa002.com/novel/load?includeTags=%E7%86%9F%E5%A5%B3&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}},{\"title\":\"NTR\",\"url\":\"https://www.uaa002.com/novel/load?includeTags=NTR&page={{page}}&size=20\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.2}}]",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9\",\"Referer\":\"https://www.uaa002.com/\"}",
+    "lastUpdateTime": 1796747126222,
+    "loginUrl": "https://www.uaa002.com/",
+    "loginCheckJs": "",
+    "loginUi": "",
+    "ruleBookInfo": {
+      "author": "@css:.nd-author__lk@text",
+      "coverUrl": "@css:.nd-cover img@src",
+      "intro": "@js:var doc=org.jsoup.Jsoup.parse(result);'评分：'+doc.select('.nd-score b').text()+'\\n\\n'+doc.select('.nd-synopsis').text()",
+      "kind": "@css:.nd-pill--cat@text&&@css:.nd-tag--live@text",
+      "lastChapter": "@css:.nd-latest@text",
+      "name": "@css:h1.nd-t1@text",
+      "tocUrl": "",
+      "wordCount": "@css:.nd-stat .n@text"
+    },
+    "ruleContent": {
+      "content": "@js:\nvar html=result,out='';\n\nif(html.indexOf('code: 478')>=0){\n    out='〖UAA限流封禁〗\\n\\n30秒内取章次数过多，触发反爬保护。\\n\\n'\n       +'〖解封方法〗\\n'\n       +'1.点书源菜单「登录」→浏览器打开UAA\\n'\n       +'2.随便打开一本书的章节→完成验证码\\n'\n       +'3.返回阅读App刷新本章\\n\\n'\n       +'〖或等待〗约10分钟后自动解除。';\n}\nelse if(html.indexOf('code: 3,')>=0){\n    out='〖本章需付费购买〗\\n\\n'\n       +'账号登录正常，但U币余额不足或免费额度已用完。\\n'\n       +'这是UAA平台付费墙，不是书源解析失败。';\n}\nelse if(html.indexOf('code: 4,')>=0){\n    out='〖本章需单独购买〗\\n\\n'\n       +'该章节需要消耗U币购买后才能阅读。';\n}\nelse if(html.indexOf('code: 1,')>=0 && html.indexOf('以下正文内容已隐藏')>=0){\n    out='〖需登录后阅读〗\\n\\n'\n       +'当前请求处于游客状态。\\n'\n       +'请打开书源「登录」，完成UAA账号登录后返回刷新本章。';\n}\nelse{\n    var doc=org.jsoup.Jsoup.parse(html);\n    var ps=doc.select('.reader-body p');\n    var arr=[];\n    var bad=[\n        '女儿骚',\n        '永久域名',\n        '最新热门色情视频',\n        'UAA热门板块',\n        'uaadizhi',\n        '最佳浏览',\n        '建议您使用谷歌Chrome',\n        '苹果Safari',\n        'VPN设置',\n        '电报',\n        't.me',\n        '18禁',\n        '付费章节',\n        '以下正文内容已隐藏',\n        '立即登录',\n        '开通VIP',\n        '解锁全站'\n    ];\n\n    for(var i=0;i<ps.size();i++){\n        var t=ps.get(i).text().trim();\n        if(!t) continue;\n\n        var skip=0;\n        for(var j=0;j<bad.length;j++){\n            if(t.indexOf(bad[j])>=0){\n                skip=1;\n                break;\n            }\n        }\n\n        if(!skip) arr.push(t);\n    }\n\n    if(arr.length==0){\n        out='正文提取为空：可能网络波动、登录态失效，或UAA页面再次变化。请刷新重试。';\n    }else{\n        out=arr.join('\\n');\n    }\n}\nout\n"
+    },
+    "ruleExplore": {
+      "author": "$.authors",
+      "bookList": "@json:$.model.data",
+      "bookUrl": "https://www.uaa002.com/novel/intro?id={{$.id}}",
+      "coverUrl": "$.coverUrl",
+      "intro": "$.brief",
+      "kind": "{{$.categories}}\n{{$.tags}}\n{{$.pornRateDesc##\\((.*)\\)##$1###}}\n{{result.finished == 1 ? \"完结\" : \"连载\"}}\n{{$.lengthTypeDesc}}\n{{$.score > 0 ? \"评分：\" + $.score : \"\"}}",
+      "lastChapter": "({{$.updateTimeFormat}}){{$.latestUpdate}}",
+      "name": "$.title",
+      "wordCount": "$.wordCountFormat"
+    },
+    "ruleSearch": {
+      "author": "$.authors",
+      "bookList": "$.model.data",
+      "bookUrl": "https://www.uaa002.com/novel/intro?id={{$.id}}",
+      "coverUrl": "$.coverUrl",
+      "intro": "$.brief",
+      "kind": "{{$.categories}}\n{{$.tags}}\n{{$.pornRateDesc##\\((.*)\\)##$1###}}\n{{result.finished == 1 ? \"完结\" : \"连载\"}}\n{{$.lengthTypeDesc}}\n{{$.score > 0 ? \"评分：\" + $.score : \"评分：暂无评分\"}}",
+      "lastChapter": "({{$.updateTimeFormat}}){{$.latestUpdate}}",
+      "name": "$.title",
+      "wordCount": "$.wordCountFormat"
+    },
+    "ruleToc": {
+      "chapterList": "@css:#ndcBody a.ndc-row",
+      "chapterName": "@css:a@title",
+      "chapterUrl": "@css:a@href",
+      "isVip": "@css:.ndc-acc@text##注册会员",
+      "updateTime": ""
+    },
+    "searchUrl": "https://www.uaa002.com/novel/load?keyword={{key}}&page={{page}}&size=20",
+    "weight": 0,
+    "httpUserAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+    "concurrentRate": "3400"
+  },
+  {
+    "bookSourceComment": "爱丽丝书屋TW稳定版V11。\n【当前验证】2026-12-09 已实际验证 https://www.alicesw.tw 首页、搜索/分类页、书籍详情、目录、章节正文均可访问。\n【不再使用】alicesw5/6/7.homes 当前在用户网络中全部超时；alicesw3.homes详情页会触发CDN浏览器验证。\n【架构】搜索/发现/详情/目录走当前网页HTML；章节使用WebView读取可见正文，降低前端class改版影响。\n【登录】启用CookieJar；如需要登录内容，书源登录页会打开 alicesw.tw 首页，请在网页内完成登录。\n【分类】玄幻/都市使用当前已验证的精确category参数；其余题材用站内检索兜底；标签使用当前 /search?tag=。\n【优先目标】稳定阅读，不再依赖易失效API和镜像测速。\n【2026-12-09修复】正文不再依赖“第X章”标题识别；WebView优先抓文章段落，失败时回退整页文本。\n【2026-12-09正文修复2】章节改走官方 /api/v1/chapters/{chapter_no}，只读取 data.content；HTML 仅作兜底，不再把整页源码当正文。\n【版本标识】R2：正文API修复已写入。\n【R3】正文API统一增加 ?zh=hans 与JSON请求头；API无data时自动回退 /read/{chapter_no} 的 ChapterContent_content 正文容器。\n【R4登录同步】爱丽丝新版登录态保存在 localStorage.access_token。进入书源登录页，点“网页登录并同步Token”，网页完成登录后会把 token 写入 Authorization: Bearer，供第4章以后正文API使用。",
+    "bookSourceGroup": "小说,成人",
+    "bookSourceName": "爱丽丝书屋 ALICESW（自动更新·R4）",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.alicesw.tw",
+    "bookUrlPattern": "https?://(www\\.)?alicesw\\.tw/books/\\d+.*",
+    "customOrder": 0,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreUrl": "[{\"title\":\"最新上架\",\"url\":\"https://www.alicesw.tw/search?sort=latest&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.5}},{\"title\":\"热门排行\",\"url\":\"https://www.alicesw.tw/rankings?period=day&tab=hot\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.5}},{\"title\":\"题材\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},{\"title\":\"玄幻\",\"url\":\"https://www.alicesw.tw/search?category=18&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"都市\",\"url\":\"https://www.alicesw.tw/search?category=20&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"校园\",\"url\":\"https://www.alicesw.tw/search?q=校园&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"乡村\",\"url\":\"https://www.alicesw.tw/search?q=乡村&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"系统\",\"url\":\"https://www.alicesw.tw/search?q=系统&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"穿越\",\"url\":\"https://www.alicesw.tw/search?q=穿越&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"科幻\",\"url\":\"https://www.alicesw.tw/search?q=科幻&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"同人\",\"url\":\"https://www.alicesw.tw/search?q=同人&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"奇幻\",\"url\":\"https://www.alicesw.tw/search?q=奇幻&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"明星\",\"url\":\"https://www.alicesw.tw/search?q=明星&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"标签\",\"url\":\"\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":1}},{\"title\":\"后宫\",\"url\":\"https://www.alicesw.tw/search?tag=后宫&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"纯爱\",\"url\":\"https://www.alicesw.tw/search?tag=纯爱&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"调教\",\"url\":\"https://www.alicesw.tw/search?tag=调教&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"NTR\",\"url\":\"https://www.alicesw.tw/search?tag=NTR&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"熟女\",\"url\":\"https://www.alicesw.tw/search?tag=熟女&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"百合\",\"url\":\"https://www.alicesw.tw/search?tag=百合&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"重口\",\"url\":\"https://www.alicesw.tw/search?tag=重口&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}},{\"title\":\"萝莉\",\"url\":\"https://www.alicesw.tw/search?tag=萝莉&page={{page}}\",\"style\":{\"layout_flexGrow\":1,\"layout_flexBasisPercent\":0.25}}]",
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9\"}",
+    "lastUpdateTime": 1796787231983,
+    "loginUrl": "\nfunction _toast(s){try{java.toast(String(s));}catch(e){}}\nfunction _readToken(){\n    var t=\"\";\n    try{\n        t=java.webView(null,\"https://www.alicesw.tw/robots.txt\",\"localStorage.getItem('access_token')||''\");\n    }catch(e){}\n    t=t==null?\"\":String(t).trim();\n    if(t===\"null\"||t===\"undefined\")t=\"\";\n    return t;\n}\nfunction LoginWeb(){\n    try{\n        java.startBrowserAwait(\"https://www.alicesw.tw/login?redirect=%2F\",\"爱丽丝登录\");\n    }catch(e){\n        try{java.startBrowser(\"https://www.alicesw.tw/login?redirect=%2F\",\"爱丽丝登录\");}catch(e2){}\n    }\n    try{Packages.java.lang.Thread.sleep(200);}catch(e){}\n    var t=_readToken();\n    if(!t){\n        _toast(\"没有读取到 access_token，请确认网页已登录后再点一次“网页登录并同步Token”\");\n        return;\n    }\n    source.putLoginHeader(JSON.stringify({Authorization:\"Bearer \"+t}));\n    _toast(\"Token同步成功\");\n}\nfunction CheckToken(){\n    var t=_readToken();\n    if(!t){\n        _toast(\"网页 localStorage 中没有 access_token\");\n        return;\n    }\n    source.putLoginHeader(JSON.stringify({Authorization:\"Bearer \"+t}));\n    _toast(\"已读取并同步Token\");\n}\nfunction ClearToken(){\n    try{source.removeLoginHeader();}catch(e){}\n    _toast(\"已清除阅读书源Token\");\n}\nfunction login(){return \"ok\";}\n",
+    "loginCheckJs": "var response=result;\ntry{\n  if(response && typeof response.code===\"function\" && response.code()===401){\n    var t=java.webView(null,\"https://www.alicesw.tw/robots.txt\",\"localStorage.getItem('access_token')||''\");\n    t=t==null?\"\":String(t).trim();\n    if(t && t!==\"null\" && t!==\"undefined\"){\n      source.putLoginHeader(JSON.stringify({Authorization:\"Bearer \"+t}));\n      try{java.getHeaderMap().putAll(source.getLoginHeaderMap());}catch(e){}\n      try{response=java.getStrResponse();}catch(e2){}\n    }\n  }\n}catch(e){}\nresponse;",
+    "loginUi": "[\n  {\n    \"name\": \"网页登录并同步Token\",\n    \"type\": \"button\",\n    \"action\": \"LoginWeb()\"\n  },\n  {\n    \"name\": \"检查Token\",\n    \"type\": \"button\",\n    \"action\": \"CheckToken()\"\n  },\n  {\n    \"name\": \"清除Token\",\n    \"type\": \"button\",\n    \"action\": \"ClearToken()\"\n  }\n]",
+    "ruleSearch": {
+      "bookList": "@js:\nvar out=new Packages.java.util.ArrayList();\ntry{\n    var doc=org.jsoup.Jsoup.parse(String(result||\"\"));\n    var as=doc.select(\"a[href^=/books/]\");\n    var seen={};\n    for(var i=0;i<as.size();i++){\n        var a=as.get(i);\n        var href=String(a.attr(\"href\")||\"\").trim();\n        if(!/^\\/books\\/\\d+/.test(href) || seen[href]) continue;\n\n        var all=String(a.text()||\"\").replace(/\\s+/g,\" \").trim();\n        if(!all) continue;\n\n        // Prefer a heading inside the card.\n        var h=a.select(\"h1,h2,h3,h4,h5\").first();\n        var name=h!=null?String(h.text()||\"\").trim():\"\";\n\n        // Current site cards often contain \"R18 + title + 作者：xxx ...\"\n        if(!name){\n            var t=all.replace(/^R18\\s*/i,\"\");\n            var p=t.indexOf(\"作者：\");\n            if(p<0)p=t.indexOf(\"作者:\");\n            name=(p>0?t.substring(0,p):t).trim();\n        }\n        name=name.replace(/^R18\\s*/i,\"\").trim();\n        if(!name || name.length>120) continue;\n\n        var author=\"\";\n        var ma=all.match(/作者[：:]\\s*([^\\s·]+?)(?=(?:校园|玄幻|乡村|都市|乱伦|武侠|系统|穿越|科幻|同人|奇幻|明星|百合|重口|反差|纯爱|萝莉|伪娘|凌辱|媚黑|NTR|熟女|言情|调教|耽美|堕落|经典|其他)\\b|·|\\s+\\d)/);\n        if(ma) author=ma[1].trim();\n\n        var wc=\"\";\n        var mw=all.match(/(\\d+(?:\\.\\d+)?万字|\\d+(?:,\\d+)*\\s*字)/);\n        if(mw) wc=mw[1];\n\n        var img=a.select(\"img\").first();\n        var cover=img!=null?String(img.attr(\"src\")||\"\"):\"\";\n\n        out.add(JSON.stringify({\n            n:name,\n            a:author,\n            u:\"https://www.alicesw.tw\"+href,\n            i:cover,\n            w:wc,\n            s:all\n        }));\n        seen[href]=1;\n    }\n}catch(e){\n    java.log(\"ALICESW-TW列表解析失败:\"+e);\n}\nout;",
+      "name": "$.n",
+      "author": "$.a",
+      "bookUrl": "$.u",
+      "coverUrl": "$.i",
+      "wordCount": "$.w",
+      "intro": "$.s"
+    },
+    "ruleExplore": {
+      "bookList": "@js:\nvar out=new Packages.java.util.ArrayList();\ntry{\n    var doc=org.jsoup.Jsoup.parse(String(result||\"\"));\n    var as=doc.select(\"a[href^=/books/]\");\n    var seen={};\n    for(var i=0;i<as.size();i++){\n        var a=as.get(i);\n        var href=String(a.attr(\"href\")||\"\").trim();\n        if(!/^\\/books\\/\\d+/.test(href) || seen[href]) continue;\n\n        var all=String(a.text()||\"\").replace(/\\s+/g,\" \").trim();\n        if(!all) continue;\n\n        // Prefer a heading inside the card.\n        var h=a.select(\"h1,h2,h3,h4,h5\").first();\n        var name=h!=null?String(h.text()||\"\").trim():\"\";\n\n        // Current site cards often contain \"R18 + title + 作者：xxx ...\"\n        if(!name){\n            var t=all.replace(/^R18\\s*/i,\"\");\n            var p=t.indexOf(\"作者：\");\n            if(p<0)p=t.indexOf(\"作者:\");\n            name=(p>0?t.substring(0,p):t).trim();\n        }\n        name=name.replace(/^R18\\s*/i,\"\").trim();\n        if(!name || name.length>120) continue;\n\n        var author=\"\";\n        var ma=all.match(/作者[：:]\\s*([^\\s·]+?)(?=(?:校园|玄幻|乡村|都市|乱伦|武侠|系统|穿越|科幻|同人|奇幻|明星|百合|重口|反差|纯爱|萝莉|伪娘|凌辱|媚黑|NTR|熟女|言情|调教|耽美|堕落|经典|其他)\\b|·|\\s+\\d)/);\n        if(ma) author=ma[1].trim();\n\n        var wc=\"\";\n        var mw=all.match(/(\\d+(?:\\.\\d+)?万字|\\d+(?:,\\d+)*\\s*字)/);\n        if(mw) wc=mw[1];\n\n        var img=a.select(\"img\").first();\n        var cover=img!=null?String(img.attr(\"src\")||\"\"):\"\";\n\n        out.add(JSON.stringify({\n            n:name,\n            a:author,\n            u:\"https://www.alicesw.tw\"+href,\n            i:cover,\n            w:wc,\n            s:all\n        }));\n        seen[href]=1;\n    }\n}catch(e){\n    java.log(\"ALICESW-TW列表解析失败:\"+e);\n}\nout;",
+      "name": "$.n",
+      "author": "$.a",
+      "bookUrl": "$.u",
+      "coverUrl": "$.i",
+      "wordCount": "$.w",
+      "intro": "$.s"
+    },
+    "ruleBookInfo": {
+      "init": "<js>\nvar doc=org.jsoup.Jsoup.parse(String(result||\"\"));\nvar name=\"\";\nvar h=doc.select(\"h1\").first();\nif(h!=null)name=String(h.text()||\"\").trim();\n\nvar text=String(doc.body().text()||\"\").replace(/\\s+/g,\" \").trim();\nvar author=\"\";\nvar ma=text.match(/作者\\s*([^\\s分类]+?)(?=\\s*分类)/);\nif(ma)author=ma[1].trim();\n\nvar kind=\"\";\nvar mk=text.match(/分类\\s*([^\\s]+?)(?=\\s|收藏|阅读|\\d)/);\nif(mk)kind=mk[1].trim();\n\nvar wc=\"\";\nvar mw=text.match(/(\\d+(?:\\.\\d+)?万字|\\d+(?:,\\d+)*\\s*字)/);\nif(mw)wc=mw[1];\n\nvar intro=\"\";\nvar si=text.indexOf(\"作品简介\");\nvar ei=text.indexOf(\"章节目录\");\nif(si>=0 && ei>si){\n    intro=text.substring(si+4,ei).replace(/^展开/,\"\").trim();\n}\n\nvar cover=\"\";\nvar imgs=doc.select(\"img\");\nfor(var i=0;i<imgs.size();i++){\n    var im=imgs.get(i);\n    var alt=String(im.attr(\"alt\")||\"\");\n    if(name && alt.indexOf(name)>=0){\n        cover=String(im.attr(\"src\")||\"\");\n        break;\n    }\n}\nbook.putVariable(\"ATW_NAME\",name);\nbook.putVariable(\"ATW_AUTHOR\",author);\nbook.putVariable(\"ATW_KIND\",kind);\nbook.putVariable(\"ATW_WC\",wc);\nbook.putVariable(\"ATW_INTRO\",intro);\nbook.putVariable(\"ATW_COVER\",cover);\n</js>",
+      "name": "@js:String(book.getVariable('ATW_NAME')||'');",
+      "author": "@js:String(book.getVariable('ATW_AUTHOR')||'');",
+      "kind": "@js:String(book.getVariable('ATW_KIND')||'');",
+      "wordCount": "@js:String(book.getVariable('ATW_WC')||'');",
+      "intro": "@js:String(book.getVariable('ATW_INTRO')||'');",
+      "coverUrl": "@js:String(book.getVariable('ATW_COVER')||'');",
+      "tocUrl": ""
+    },
+    "ruleToc": {
+      "chapterList": "@js:\nvar out=new Packages.java.util.ArrayList();\ntry{\n    var doc=org.jsoup.Jsoup.parse(String(result||\"\"));\n    var as=doc.select(\"a[data-chapter-row][href],a[href^=/read/]\");\n    var seen={};\n    for(var i=0;i<as.size();i++){\n        var a=as.get(i);\n        var href=String(a.attr(\"href\")||\"\").trim();\n        var m=href.match(/\\/read\\/(\\d{1,15})/);\n        if(!m) continue;\n        var no=String(a.attr(\"data-chapter-row\")||m[1]).trim();\n        if(!/^\\d{1,15}$/.test(no) || seen[no]) continue;\n\n        var t=\"\";\n        var tt=a.select(\"span[class*=ChapterList_title]\").first();\n        if(tt!=null) t=String(tt.text()||\"\").trim();\n        if(!t) t=String(a.text()||\"\").replace(/\\s+/g,\" \").trim();\n        if(!t) t=\"第\"+(out.size()+1)+\"节\";\n\n        out.add(JSON.stringify({\n            t:t,\n            u:\"https://www.alicesw.tw/api/v1/chapters/\"+no\n        }));\n        seen[no]=1;\n    }\n}catch(e){\n    java.log(\"ALICESW-TW目录解析失败:\"+e);\n}\nout;",
+      "chapterName": "$.t",
+      "chapterUrl": "$.u\n@js:\nvar u=String(result||\"\");\nif(u.indexOf(\"?\")<0)u+=\"?zh=hans\";\nresult=u+',{\"headers\":{\"Accept\":\"application/json, text/javascript, */*; q=0.01\",\"Content-Type\":\"application/json; charset=utf-8\",\"Referer\":\"https://www.alicesw.tw/\"}}';",
+      "isVip": "",
+      "updateTime": ""
+    },
+    "ruleContent": {
+      "content": "@js:\n(function(){\n var s=String(result||\"\").trim(),j=null,d=null,c=\"\";\n try{j=JSON.parse(s);d=j&&j.data?j.data:null;}catch(e){}\n if(d&&d.can_read===false)return \"【爱丽丝】本章未解锁或需要登录。\";\n if(d&&d.content!=null){\n   c=String(d.content).replace(/\\r/g,\"\").replace(/[\\u200B-\\u200F\\u202A-\\u202F\\u2060-\\u206F\\uFEFF]/g,\"\").trim();\n   if(c)return c.replace(/\\n{3,}/g,\"\\n\\n\");\n }\n var m=String(baseUrl||\"\").match(/\\/chapters\\/(\\d+)/),n=m?m[1]:\"\";\n if(n){\n   try{\n     var r=java.ajax(\"https://www.alicesw.tw/read/\"+n+\"?zh=hans\");\n     var h=(r&&typeof r.body===\"function\")?String(r.body()):String(r||\"\");\n     var doc=org.jsoup.Jsoup.parse(h);\n     doc.select(\"script,style,noscript,template\").remove();\n     var b=doc.select(\"div[class*=ChapterContent_content]\").first();\n     if(b==null)b=doc.select(\"article[class*=page_article]\").first();\n     if(b!=null){\n       var ps=b.select(\"div[data-indent-line],p\"),out=[];\n       for(var i=0;i<ps.size();i++){var t=ps.get(i).text().trim();if(t)out.push(t);}\n       if(out.length)return out.join(\"\\n\");\n       var tx=b.text().trim();if(tx)return tx;\n     }\n   }catch(e2){}\n }\n var msg=j?String(j.msg||j.message||j.error||\"\"):\"\";\n return \"【爱丽丝】正文接口暂不可用\"+(msg?(\"：\"+msg):\"\")+\"。\";\n})()",
+      "nextContentUrl": ""
+    },
+    "searchUrl": "https://www.alicesw.tw/search?q={{java.encodeURI(key)}}&page={{page}}",
+    "weight": 0
+  }
+]
